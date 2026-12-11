@@ -1,0 +1,18 @@
+{
+  "_comment": "Where ArchaicLib downloads the original files of this port from. Edit freely; set locked=true to keep your edits when the mod updates. Files go to archaic_originals/ and are checked by sha256.",
+  "port": "runicdungeons",
+  "version": 1,
+  "locked": false,
+  "files": [
+    {
+      "file": "RunicDungeons-1.1.7b.jar",
+      "name": "Runic Dungeons v1.1.7b for 1.7.10 (by MrComputerGhost)",
+      "sha256": "36c0a96683ec1cb84fcfc2fb70a194d21f393af18cbe8fe181265cb4a80a5f7a",
+      "size": 701902,
+      "page": "https://www.curseforge.com/minecraft/mc-mods/runic-dungeons/files/2310826",
+      "mirrors": [
+        "https://mediafilez.forgecdn.net/files/2310/826/RunicDungeons-1.1.7b.jar"
+      ]
+    }
+  ]
+}
