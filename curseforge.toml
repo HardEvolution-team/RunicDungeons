@@ -1,3 +1,4 @@
+project_id = 1868053
 jar = "build/libs/runicdungeons-1.0.0.jar"
 changelog = "CHANGELOG.md"
 changelog_type = "markdown"
